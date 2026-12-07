@@ -195,7 +195,13 @@ window.PHOTO_ITEMS = [
   { id: 196, title: "蓝天下的古建门楼", category: "建筑", src: "assets/images-web/traditional-gate-blue-sky-01.webp" },
   { id: 197, title: "纸伞长巷", category: "城市", src: "assets/images-web/paper-umbrella-alley-01.webp" },
   { id: 198, title: "蓝天系留气球", category: "生活", src: "assets/images-web/tethered-balloon-blue-sky-01.webp" },
-  { id: 199, title: "湖畔落日倒影", category: "风景", src: "assets/images-web/lakeside-sunset-reflection-01.webp" }
+  { id: 199, title: "湖畔落日倒影", category: "风景", src: "assets/images-web/lakeside-sunset-reflection-01.webp" },
+  { id: 200, title: "秋林遛狗", category: "生活", src: "assets/images-web/autumn-woods-dog-walk-01.webp" },
+  { id: 201, title: "秋色水岸", category: "风景", src: "assets/images-web/autumn-lakeside-foliage-01.webp" },
+  { id: 202, title: "红枫枝叶", category: "植物", src: "assets/images-web/red-maple-leaves-01.webp" },
+  { id: 203, title: "枝头小鸟", category: "鸟类", src: "assets/images-web/small-bird-on-branch-01.webp" },
+  { id: 204, title: "栈道旁的白鹅", category: "鸟类", src: "assets/images-web/white-geese-by-boardwalk-01.webp" },
+  { id: 205, title: "水边三只白鹅", category: "鸟类", src: "assets/images-web/three-white-geese-01.webp" }
 ];
 
 window.PHOTO_CATEGORIES = ["全部", "风景", "植物", "城市", "建筑", "活动", "生活", "食物", "动物", "鸟类"];
