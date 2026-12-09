@@ -4,7 +4,7 @@ window.BLOG_POSTS = [
     "title": "家庭的变化与生活的延续",
     "subtitle": "婚姻门槛背后的家庭生活压力",
     "category": "随笔",
-    "label": "新篇",
+    "label": "",
     "sample": false,
     "excerpt": "从婚后生活压力带来的顾虑出发，结合工时、照护补偿、养老金和意定监护的具体案例，讨论家庭的负担怎样分担，共同生活怎样延续。",
     "paragraphs": [
@@ -317,7 +317,7 @@ window.BLOG_POSTS = [
     "title": "科技资本化与公共权力资本化",
     "subtitle": "技术权利、生产收益与公共决策",
     "category": "随笔",
-    "label": "新篇",
+    "label": "",
     "sample": false,
     "excerpt": "从技术作为生产要素出发，结合九国具体事例，讨论研发投入、技术控制、收益分配与公共决策之间的联系。",
     "paragraphs": [

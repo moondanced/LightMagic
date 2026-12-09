@@ -2,7 +2,7 @@
   "use strict";
   if (!window.LightMagicAccess || !window.LightMagicAccess.isUnlocked()) return;
   const dataScript = document.createElement("script");
-  dataScript.src = "assets/js/blog-posts.js?v=20261209-dates";
+  dataScript.src = "assets/js/blog-posts.js?v=20261209-labels";
   dataScript.onload = () => {
     try { initialize(); }
     catch (error) {
@@ -44,7 +44,7 @@
       listScroll = window.scrollY;
       returnFocus = trigger;
       document.getElementById("articleTitle").textContent = post.title;
-      document.getElementById("articleMeta").textContent = post.category + " / " + (post.label || "文章") + " · 约 " + Math.max(1, Math.ceil(post.paragraphs.join("").length / 300)) + " 分钟阅读";
+      document.getElementById("articleMeta").textContent = post.category + (post.label ? " / " + post.label : "") + " · 约 " + Math.max(1, Math.ceil(post.paragraphs.join("").length / 300)) + " 分钟阅读";
       document.getElementById("articleByline").textContent = "P-1899 ／ " + (post.subtitle || (post.sample ? "示例文章" : "随笔"));
       const publicationDate = document.getElementById("articlePublishedAt");
       publicationDate.hidden = !post.publishedAt;
@@ -104,8 +104,8 @@
       replaceChildren(list, []);
       filtered.forEach(post => {
         const article = element("article", "post");
-        const meta = element("div", "post-meta", post.category + " / ");
-        meta.appendChild(element("span", "sample-tag", post.label || (post.sample ? "示例" : "文章")));
+        const meta = element("div", "post-meta", post.category + (post.label ? " / " : ""));
+        if (post.label) meta.appendChild(element("span", "sample-tag", post.label));
         const heading = element("h2", "");
         const title = element("button", "post-title", post.title);
         title.type = "button";
