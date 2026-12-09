@@ -2,7 +2,7 @@
   "use strict";
   if (!window.LightMagicAccess || !window.LightMagicAccess.isUnlocked()) return;
   const dataScript = document.createElement("script");
-  dataScript.src = "assets/js/blog-posts.js?v=20261127-family-4";
+  dataScript.src = "assets/js/blog-posts.js?v=20261209-dates";
   dataScript.onload = () => {
     try { initialize(); }
     catch (error) {
@@ -46,6 +46,10 @@
       document.getElementById("articleTitle").textContent = post.title;
       document.getElementById("articleMeta").textContent = post.category + " / " + (post.label || "文章") + " · 约 " + Math.max(1, Math.ceil(post.paragraphs.join("").length / 300)) + " 分钟阅读";
       document.getElementById("articleByline").textContent = "P-1899 ／ " + (post.subtitle || (post.sample ? "示例文章" : "随笔"));
+      const publicationDate = document.getElementById("articlePublishedAt");
+      publicationDate.hidden = !post.publishedAt;
+      publicationDate.dateTime = post.publishedAt || "";
+      publicationDate.textContent = post.publishedAt ? post.publishedAt.replace(/-/g, "/") : "";
       let referenceIndex = 0;
       const content = (post.blocks || post.paragraphs.map(text => ({type: "paragraph", text}))).map(block => {
         if (block.type === "image") {

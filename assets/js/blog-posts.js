@@ -309,7 +309,8 @@ window.BLOG_POSTS = [
         "src": "assets/images-web/white-pigeons-yellow-chairs-01.webp",
         "caption": ""
       }
-    ]
+    ],
+    "publishedAt": "2026-11-27"
   },
   {
     "id": "technology-capital-power",
@@ -817,7 +818,8 @@ window.BLOG_POSTS = [
         "src": "assets/stone-arches-01.jpg",
         "caption": ""
       }
-    ]
+    ],
+    "publishedAt": "2026-11-24"
   },
   {
     "id": "survival-elements",
@@ -1077,6 +1079,7 @@ window.BLOG_POSTS = [
         "src": "assets/images-web/sunflower-closeup-01.webp",
         "caption": ""
       }
-    ]
+    ],
+    "publishedAt": "2026-11-16"
   }
 ];
